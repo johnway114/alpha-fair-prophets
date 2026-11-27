@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T17:10:24.242636+00:00",
+  "script": "check_one_sample.py",
+  "script_sha256": "352e0ab38c4261a63f9044ba1bfe1eb6ecbbbe6e4cb6fd7a9cd6132d4a088397",
+  "input_sha256": {
+    "ONE-SAMPLE.md": "70422733b1689015f05a12d91884798ea270e544b7f890f355ff91479c021506"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "PROVED_FINITE_DOMAIN",
+  "domain": "Exact scalar check for two live dates; all permutations for the three-to-five-date attainable bounds and five-date rank-only upper; secretary constants n=2..7. The law-uniform reductions and asymptotics are written proofs.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 0.0415,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": "8d67f560505bf0f59f5daa94e5ee8219492c9a1b",
+  "git_dirty": true,
+  "git_status": [
+    " M AUDIT.md",
+    " M README.md",
+    " M SOURCES.md",
+    " M STATE.md",
+    "?? ONE-SAMPLE-RECEIPT.json",
+    "?? ONE-SAMPLE.md",
+    "?? check_one_sample.py"
+  ],
+  "stdout": "{\"claim_status\": \"PROVED_FINITE_DOMAIN\", \"domain\": \"Exact scalar check for two live dates; all permutations for the three-to-five-date attainable bounds and five-date rank-only upper; secretary constants n=2..7. The law-uniform reductions and asymptotics are written proofs.\", \"rank_only_ceiling_n5\": \"623/1250\", \"two_date_lower\": \"(1+1/sqrt(5))/2\", \"attainable_rank_policy_lower\": {\"3\": \"2880624781/4920993003\", \"4\": \"22412171759701092939676099/43266496617473209142280100\", \"5\": \"192406339186405260061128394565562080335073/396202892348632022307291612111613378703125\"}, \"one_sample_ceilings\": {\"2\": \"3/4\", \"3\": \"11/18\", \"4\": \"13/24\", \"5\": \"77/150\", \"6\": \"29/60\", \"7\": \"459/980\"}}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "PROVED_FINITE_DOMAIN",
+    "domain": "Exact scalar check for two live dates; all permutations for the three-to-five-date attainable bounds and five-date rank-only upper; secretary constants n=2..7. The law-uniform reductions and asymptotics are written proofs.",
+    "rank_only_ceiling_n5": "623/1250",
+    "two_date_lower": "(1+1/sqrt(5))/2",
+    "attainable_rank_policy_lower": {
+      "3": "2880624781/4920993003",
+      "4": "22412171759701092939676099/43266496617473209142280100",
+      "5": "192406339186405260061128394565562080335073/396202892348632022307291612111613378703125"
+    },
+    "one_sample_ceilings": {
+      "2": "3/4",
+      "3": "11/18",
+      "4": "13/24",
+      "5": "77/150",
+      "6": "29/60",
+      "7": "459/980"
+    }
+  }
+}

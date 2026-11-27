@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T17:19:14.217419+00:00",
+  "script": "check_five_gaps.py",
+  "script_sha256": "2872d357febc2488596e48e1da161e506557f8defffea28a9a8bad5e4fb08cc0",
+  "input_sha256": {
+    "FIVE-GAPS.md": "a6d9413fe74f911dd5d49652b99ff7fe29482849112e52a4220e3022224c3687"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "PROVED_FINITE_DOMAIN",
+  "domain": "Every mixed ray pair in every closed factor-two root-comparison chamber of sorted six-vectors, averaged over all 720 orders. FIVE-GAPS.md proves coverage of the continuum and the limiting IID upper for this policy.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 0.1991,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": "8d67f560505bf0f59f5daa94e5ee8219492c9a1b",
+  "git_dirty": true,
+  "git_status": [
+    " M AUDIT.md",
+    " M README.md",
+    " M SOURCES.md",
+    " M STATE.md",
+    "?? FIVE-GAPS.md",
+    "?? ONE-SAMPLE-RECEIPT.json",
+    "?? ONE-SAMPLE.md",
+    "?? check_five_gaps.py",
+    "?? check_one_sample.py"
+  ],
+  "stdout": "{\"claim_status\": \"PROVED_FINITE_DOMAIN\", \"domain\": \"Every mixed ray pair in every closed factor-two root-comparison chamber of sorted six-vectors, averaged over all 720 orders. FIVE-GAPS.md proves coverage of the continuum and the limiting IID upper for this policy.\", \"patterns\": 132, \"candidate_rays\": 63, \"mixed_pairs\": 6549, \"orders_per_pattern\": 720, \"certified_policy_ratio\": \"22093712170084259050742193859042203749376/44039795666751631334531101018596142578125\", \"near_constant_limit\": \"940849250358122198809/1584213016276736328125\", \"rare_jackpot_limit\": \"22093712170084259050742193859042203749376/44039795666751631334531101018596142578125\", \"all_policy_upper_from_one_sample\": \"77/150\"}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "PROVED_FINITE_DOMAIN",
+    "domain": "Every mixed ray pair in every closed factor-two root-comparison chamber of sorted six-vectors, averaged over all 720 orders. FIVE-GAPS.md proves coverage of the continuum and the limiting IID upper for this policy.",
+    "patterns": 132,
+    "candidate_rays": 63,
+    "mixed_pairs": 6549,
+    "orders_per_pattern": 720,
+    "certified_policy_ratio": "22093712170084259050742193859042203749376/44039795666751631334531101018596142578125",
+    "near_constant_limit": "940849250358122198809/1584213016276736328125",
+    "rare_jackpot_limit": "22093712170084259050742193859042203749376/44039795666751631334531101018596142578125",
+    "all_policy_upper_from_one_sample": "77/150"
+  }
+}

@@ -16,6 +16,21 @@ An allocator observes nonnegative values one at a time and must split a unit bud
 - **Identical law, every finite horizon, one explicit policy.** The same future-mean rule — compare today's prize with the expected total still to come — guarantees at least 86/125 = 68.8% of expected prophet welfare. It needs only the common mean. This strengthens an earlier 64.255% induction for the same rule, in [TWO-THIRDS.md](TWO-THIRDS.md). On one explicit 3,500-draw three-value law, this policy gets less than 72.7927%. That ceiling is policy-specific and does not rule out a better policy.
 - **A limit against all adaptive policies.** An explicit IID triangular array of rare jackpots holds even an optimal policy to a limiting ratio in [4294546863/5750000000, 46753933/62500000], i.e. about 74.6877%–74.8063%. Thus the optimum stays below 75% in the limit. The reduction of that example to a Poisson control problem is a written argument, not a machine formalisation; the block certificates for the limiting control problem are in [IID-SPARSE-RECEIPT.json](IID-SPARSE-RECEIPT.json). For any one fixed law with finite positive mean, the optimal ratio still tends to 100%. Neither all-horizon constant (the 68.8% policy guarantee, nor the all-policy limit) is claimed to be sharp. Four dates and other values of α are separate questions.
 
+## Addendum: one free sample, no mean
+
+**Status.** Computer-checked, unrefereed, not independently reviewed by a human. This is a different information model from the known-mean results above.
+
+The allocator is given one free training draw from an unknown IID nonnegative law of finite positive mean, then \(n\) live draws from the same law. It is not told the law or its mean. Only live draws receive shares. Write \(G_{n,1}\) for the best worst-case online/prophet ratio in this model.
+
+- **Two live dates.** A comparison of the first prize with the sample guarantees at least \((1+1/\sqrt{5})/2\approx 0.72360679775\). This constant is sharp among rules that use only the ordering. No rule can guarantee more than \(3/4\). The two-date lower identity is receipted; sharpness of that constant among comparison-only rules is a written argument.
+- **Ceilings for \(n=3,\ldots,7\).** Against all fractional policies, \(G_{n,1}\le 11/18\), \(13/24\), \(77/150\), \(29/60\), \(459/980\) respectively. In particular \(G_{6,1}\le 29/60<1/2\), and the half-guarantee remains impossible at every later horizon. These finite secretary-style ceilings are receipted. The law-uniform reduction that justifies transferring them to every IID law, and the asymptotic bound \(\limsup G_{n,k(n)}\le 1/e\) for sublinear training samples, are written arguments.
+- **Five live dates.** One explicit rule, which distinguishes a prize more than four times the previous maximum from an ordinary record, has exact worst-case ratio
+  \(C=22093712170084259050742193859042203749376/44039795666751631334531101018596142578125\approx 0.50167608263>1/2\).
+  This is sharp for that rule, not among all rules. Comparison-only rules are capped at \(623/1250=0.4984\). The all-policy ceiling remains \(77/150\). The receipt checks 6,549 exact mixed-pair inequalities covering all numerical inputs on each closed comparison chamber; coverage of the continuum, and the limiting IID upper bound for this policy, are written in [FIVE-GAPS.md](FIVE-GAPS.md).
+- **A uniform floor.** A written argument gives at least \(1/4\) at every horizon even with no training sample. Thus, with one sample, the long-horizon guarantee is bounded below by \(1/4\) and above asymptotically by \(1/e\). Neither sharpness nor existence of a limit is claimed.
+
+See [ONE-SAMPLE.md](ONE-SAMPLE.md), [ONE-SAMPLE-RECEIPT.json](ONE-SAMPLE-RECEIPT.json), [FIVE-GAPS.md](FIVE-GAPS.md) and [FIVE-GAPS-RECEIPT.json](FIVE-GAPS-RECEIPT.json).
+
 ## Archived receipts
 
 All of the following checkers reported `passed: true` on 27 November 2026, on Python 3.13.5, platform `macOS-26.5.2-arm64-arm-64bit-Mach-O`.
@@ -28,6 +43,9 @@ All of the following checkers reported `passed: true` on 27 November 2026, on Py
 - [IID-SPARSE-RECEIPT.json](IID-SPARSE-RECEIPT.json) (`check_sparse_iid.py`, 16:32:00 UTC, `PROVED_FINITE_DOMAIN`, 32,768 blocks). `lower_ratio` `4294546863/5750000000`, `upper_ratio` `46753933/62500000`. The Poisson reduction itself is a written proof.
 - [TWO-THIRDS-RECEIPT.json](TWO-THIRDS-RECEIPT.json) (`check_two_thirds.py`, 16:52:12 UTC, 0.0823 seconds, `PROVED_UNIVERSAL`). `uniform_lower_ratio` `86/125`; `two_thirds_discriminant` `-1753/101250`; `stronger_discriminant` `-444517/175781250`; policy-specific witness upper ratio `363963073918806743/500000000000000000` at n = 3500 on the specified three-value law.
 
+- [ONE-SAMPLE-RECEIPT.json](ONE-SAMPLE-RECEIPT.json) (`check_one_sample.py`, 17:10:24 UTC, 0.0415 seconds, `PROVED_FINITE_DOMAIN`). Two-date lower `(1+1/sqrt(5))/2`; rank-only five-date ceiling `623/1250`; all-policy ceilings `3/4`, `11/18`, `13/24`, `77/150`, `29/60`, `459/980` for \(n=2\ldots7\). The law-uniform reductions and asymptotics are written proofs.
+- [FIVE-GAPS-RECEIPT.json](FIVE-GAPS-RECEIPT.json) (`check_five_gaps.py`, 17:19:14 UTC, 0.1991 seconds, `PROVED_FINITE_DOMAIN`, 6,549 mixed pairs). `certified_policy_ratio` equals the rare-jackpot value \(C\) above; `all_policy_upper_from_one_sample` `77/150`. Continuum coverage is a written proof.
+
 ## How to reproduce
 
 From this directory, with `econ-lab` and SymPy in the same Python environment:
@@ -39,6 +57,8 @@ econ-lab verify --require-claim --receipt SHARP-RECEIPT.json --inputs SHARP-THRE
 econ-lab verify --require-claim --receipt IID-HORIZONS-RECEIPT.json --inputs IID-FUTURE-MEAN.md IID-HORIZONS.md -- check_iid_horizons.py
 econ-lab verify --require-claim --receipt TWO-THIRDS-RECEIPT.json --inputs TWO-THIRDS.md check_iid_horizons.py IID-FUTURE-MEAN.md -- check_two_thirds.py
 econ-lab verify --require-claim --receipt IID-SPARSE-RECEIPT.json --inputs IID-SPARSE.md -- check_sparse_iid.py
+econ-lab verify --require-claim --receipt ONE-SAMPLE-RECEIPT.json --inputs ONE-SAMPLE.md -- check_one_sample.py
+econ-lab verify --require-claim --receipt FIVE-GAPS-RECEIPT.json --inputs FIVE-GAPS.md -- check_five_gaps.py
 ```
 
 The probability, optimisation and reduction arguments that are not covered by a receipt are in the written proofs.
@@ -48,12 +68,12 @@ The probability, optimisation and reduction arguments that are not covered by a 
 - The 1/2 guarantee for non-identical independent laws should not be described as a new theorem. It is already in the source paper.
 - The matching three-draw upper bound and the Poisson reduction for the sparse all-policy limit are written arguments. They are not certified merely by the accompanying receipts.
 - The 68.8% all-horizon figure is a guarantee for one explicit policy, not a proof that every policy is so limited. The 72.7927% finite ceiling is likewise policy-specific.
-- Neither all-horizon constant is sharp. Four dates, other fairness parameters, and the value of knowing the mean versus a single advance sample are left open here.
+- Neither known-mean all-horizon constant is sharp. Four dates with a known mean, other fairness parameters, the optimal five-date one-sample constant (between \(C\) and \(77/150\)), and the sharp long-horizon one-sample constant remain open.
 - Reviews recorded in [AUDIT.md](AUDIT.md) are internal, non-blind AI reviews, not human or journal refereeing, and not a Lean formalisation. The literature check in [SOURCES.md](SOURCES.md) is bounded and is not a priority certificate.
 
 ## Credit
 
-The model, the general ex-post lower bound, and the 1/2 guarantee at α = 1/2 belong to Dütting, Feldman and Molina. The projected proportional allocation idea used for the future-mean policy follows Manshadi, Niazadeh and Rodilitz; their theorem is not the prophet inequality recorded here. Local research and proof drafting used OpenAI GPT-6.2 Astra as lead and all-horizon theorist, with named Astra workers for the three-date inequality (`UniversalPolicy`) and limiting upper family (`ExtremalLaw`). Non-blind proof reviews were by separate Astra workers. Bibliographic retrieval and receipt support used GPT-6 Luna. Computational independence here means separate implementations and contexts, not outside human review.
+The model, the general ex-post lower bound, and the 1/2 guarantee at α = 1/2 belong to Dütting, Feldman and Molina. The projected proportional allocation idea used for the future-mean policy follows Manshadi, Niazadeh and Rodilitz; their theorem is not the prophet inequality recorded here. Local research and proof drafting used OpenAI GPT-6.2 Astra as lead and all-horizon theorist, with named Astra workers for the three-date inequality (`UniversalPolicy`) and limiting upper family (`ExtremalLaw`). Non-blind proof reviews were by separate Astra workers. The one-sample and five-date addendum used Astra workers `SampleLimit`, `SampleGuarantee`, `GapConstruction` and `GapLimit`, as recorded in those proofs. Bibliographic retrieval and receipt support used GPT-6 Luna. Computational independence here means separate implementations and contexts, not outside human review.
 
 ## References
 
