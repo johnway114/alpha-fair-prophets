@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T16:32:00.260235+00:00",
+  "script": "check_sparse_iid.py",
+  "script_sha256": "175373d75f242db7a036965a179760315382f5d0b23a1bb98dd073a86e2b2775",
+  "input_sha256": {
+    "IID-SPARSE.md": "411e7ada9b311f6d20af4b9c1d73c095f38e1c5f60e285f607242003c2ced462"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "PROVED_FINITE_DOMAIN",
+  "domain": "Block certificates for the limiting optimum on the specified IID triangular array, all adaptive policies; the reduction to the Poisson problem is a written proof.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 2.4712,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": null,
+  "git_dirty": null,
+  "git_status": [],
+  "stdout": "{\"claim_status\": \"PROVED_FINITE_DOMAIN\", \"domain\": \"Block certificates for the limiting optimum on the specified IID triangular array, all adaptive policies; the reduction to the Poisson problem is a written proof.\", \"blocks\": 32768, \"state_intervals\": 96, \"action_intervals\": 64, \"payoff_scale\": 1000000000, \"weight_scale\": 1000000, \"lower_payoff_units\": 8589093726, \"upper_payoff_units\": 8602723672, \"lower_ratio\": \"4294546863/5750000000\", \"upper_ratio\": \"46753933/62500000\"}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "PROVED_FINITE_DOMAIN",
+    "domain": "Block certificates for the limiting optimum on the specified IID triangular array, all adaptive policies; the reduction to the Poisson problem is a written proof.",
+    "blocks": 32768,
+    "state_intervals": 96,
+    "action_intervals": 64,
+    "payoff_scale": 1000000000,
+    "weight_scale": 1000000,
+    "lower_payoff_units": 8589093726,
+    "upper_payoff_units": 8602723672,
+    "lower_ratio": "4294546863/5750000000",
+    "upper_ratio": "46753933/62500000"
+  }
+}

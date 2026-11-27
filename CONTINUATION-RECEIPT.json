@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T16:13:51.847037+00:00",
+  "script": "check_continuation.py",
+  "script_sha256": "2a3445524482ce7a74b14554811995b4dd827c8f952fd8dcb1124dcc66d0e004",
+  "input_sha256": {
+    "CONTINUATION.md": "9ce79159a7764ecc20557041d2b970158115e3392937abf9a50722694d3aa0f5"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "PROVED_FINITE_DOMAIN",
+  "domain": "Optimal ex-post ratio, three IID draws of the specified finite law; all real online shares.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 0.0182,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": null,
+  "git_dirty": null,
+  "git_status": [],
+  "stdout": "{\"claim_status\": \"PROVED_FINITE_DOMAIN\", \"domain\": \"Optimal ex-post ratio, three IID draws of the specified finite law; all real online shares.\", \"lower\": \"8354167060949/10000000000000\", \"upper\": \"1044270882619/1250000000000\"}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "PROVED_FINITE_DOMAIN",
+    "domain": "Optimal ex-post ratio, three IID draws of the specified finite law; all real online shares.",
+    "lower": "8354167060949/10000000000000",
+    "upper": "1044270882619/1250000000000"
+  }
+}

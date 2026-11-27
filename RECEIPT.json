@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T15:49:13.521655+00:00",
+  "script": "check.py",
+  "script_sha256": "3dced5b31cd9be5cbc24d1b7151d0befa12df3f78a6a40ee2a34c82b767d3381",
+  "input_sha256": {
+    "ALL-HORIZONS.md": "560c22935b5f4fc15b24cdf5a3591ac268b245e54c27a1f4f03ebb528c1a25fa",
+    "TWO-DRAWS.md": "8d7dc88956603b7b1912cfcd1f6d387ce71b6737903e6cf70962ca9534233c00"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "PROVED_UNIVERSAL",
+  "domain": "Displayed polynomial identities and sharp-family moment/limit formulas only; the distributional theorems use the accompanying written proofs.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 0.5824,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": null,
+  "git_dirty": null,
+  "git_status": [],
+  "stdout": "{\"claim_status\": \"PROVED_UNIVERSAL\", \"domain\": \"Displayed polynomial identities and sharp-family moment/limit formulas only; the distributional theorems use the accompanying written proofs.\", \"four_date_tree_policy_ratio\": \"1431/1700\"}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "PROVED_UNIVERSAL",
+    "domain": "Displayed polynomial identities and sharp-family moment/limit formulas only; the distributional theorems use the accompanying written proofs.",
+    "four_date_tree_policy_ratio": "1431/1700"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T16:13:56.158925+00:00",
+  "script": "check_three_sharp.py",
+  "script_sha256": "dd59e220881f53ea4522cbdc30e2cc9f35e06ac2e0f9dab99b00a0b0fa5ec42b",
+  "input_sha256": {
+    "SHARP-THREE.md": "cc81c529e2326263f646de9e51360276a59dd25f89aff7a7992b4afc7d4cda1b",
+    "THREE-SHARP-KERNEL.md": "283cb3767e825e5fca05adf6dff37bb4fa3149ec76564b807a68046941b5ac21"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "PROVED_UNIVERSAL",
+  "domain": "Three IID nonnegative draws with E[T^2]=1, ex-post alpha=1/2. Universal proportional-policy lower bound; uniqueness of the maximizer of its compact loss kernel. The matching optimal-policy upper bound on the escaping family is a separate analytic argument.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 4.2449,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": null,
+  "git_dirty": null,
+  "git_status": [],
+  "stdout": "{\"claim_status\": \"PROVED_UNIVERSAL\", \"domain\": \"Three IID nonnegative draws with E[T^2]=1, ex-post alpha=1/2. Universal proportional-policy lower bound; uniqueness of the maximizer of its compact loss kernel. The matching optimal-policy upper bound on the escaping family is a separate analytic argument.\", \"loss_interval_numerators\": [606205320586223855777445, 606205320586223960754199], \"loss_interval_denominator\": 1208925819614629174706176, \"guarantee_interval_numerators\": [3020572138257663563364329, 3020572138257663668341083], \"guarantee_interval_denominator\": 3626777458843887524118528, \"visited\": 27800, \"remaining\": 0, \"subdivision\": [{\"level\": 3, \"visited\": 512, \"subdivided\": 345}, {\"level\": 4, \"visited\": 2760, \"subdivided\": 535}, {\"level\": 5, \"visited\": 4280, \"subdivided\": 447}, {\"level\": 6, \"visited\": 3576, \"subdivided\": 386}, {\"level\": 7, \"visited\": 3088, \"subdivided\": 407}, {\"level\": 8, \"visited\": 3256, \"subdivided\": 409}, {\"level\": 9, \"visited\": 3272, \"subdivided\": 405}, {\"level\": 10, \"visited\": 3240, \"subdivided\": 383}, {\"level\": 11, \"visited\": 3064, \"subdivided\": 94}, {\"level\": 12, \"visited\": 752, \"subdivided\": 0}]}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "PROVED_UNIVERSAL",
+    "domain": "Three IID nonnegative draws with E[T^2]=1, ex-post alpha=1/2. Universal proportional-policy lower bound; uniqueness of the maximizer of its compact loss kernel. The matching optimal-policy upper bound on the escaping family is a separate analytic argument.",
+    "loss_interval_numerators": [
+      606205320586223855777445,
+      606205320586223960754199
+    ],
+    "loss_interval_denominator": 1208925819614629174706176,
+    "guarantee_interval_numerators": [
+      3020572138257663563364329,
+      3020572138257663668341083
+    ],
+    "guarantee_interval_denominator": 3626777458843887524118528,
+    "visited": 27800,
+    "remaining": 0,
+    "subdivision": [
+      {
+        "level": 3,
+        "visited": 512,
+        "subdivided": 345
+      },
+      {
+        "level": 4,
+        "visited": 2760,
+        "subdivided": 535
+      },
+      {
+        "level": 5,
+        "visited": 4280,
+        "subdivided": 447
+      },
+      {
+        "level": 6,
+        "visited": 3576,
+        "subdivided": 386
+      },
+      {
+        "level": 7,
+        "visited": 3088,
+        "subdivided": 407
+      },
+      {
+        "level": 8,
+        "visited": 3256,
+        "subdivided": 409
+      },
+      {
+        "level": 9,
+        "visited": 3272,
+        "subdivided": 405
+      },
+      {
+        "level": 10,
+        "visited": 3240,
+        "subdivided": 383
+      },
+      {
+        "level": 11,
+        "visited": 3064,
+        "subdivided": 94
+      },
+      {
+        "level": 12,
+        "visited": 752,
+        "subdivided": 0
+      }
+    ]
+  }
+}

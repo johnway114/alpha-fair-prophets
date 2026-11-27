@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T16:52:12.811502+00:00",
+  "script": "check_two_thirds.py",
+  "script_sha256": "4f1898d82a7351d86a76c63312a27aa9566d3f7bc121caf1671c192817688abb",
+  "input_sha256": {
+    "TWO-THIRDS.md": "a67ca1af4dacf131c130c9b722f30daf22bede974c2b4562fb45d2e293479899",
+    "check_iid_horizons.py": "82ae14efb3e931b2cff7d58de20a8b56584d48c774df65039024b66f59d1c1ea",
+    "IID-FUTURE-MEAN.md": "3c911ff0a8e2364136ddfeaefa7be2eb99092f39ee388a16131adcff94b56404"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "PROVED_UNIVERSAL",
+  "domain": "Scalar drift checks for the written all-horizon future-mean IID proof. The finite upper comparison covers only that policy at n=3500 on the specified three-value law.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 0.0823,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": null,
+  "git_dirty": null,
+  "git_status": [],
+  "stdout": "{\"claim_status\": \"PROVED_UNIVERSAL\", \"domain\": \"Scalar drift checks for the written all-horizon future-mean IID proof. The finite upper comparison covers only that policy at n=3500 on the specified three-value law.\", \"uniform_lower_ratio\": \"86/125\", \"two_thirds_discriminant\": \"-1753/101250\", \"stronger_discriminant\": \"-444517/175781250\", \"witness_policy_ratio_upper\": \"363963073918806743/500000000000000000\"}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "PROVED_UNIVERSAL",
+    "domain": "Scalar drift checks for the written all-horizon future-mean IID proof. The finite upper comparison covers only that policy at n=3500 on the specified three-value law.",
+    "uniform_lower_ratio": "86/125",
+    "two_thirds_discriminant": "-1753/101250",
+    "stronger_discriminant": "-444517/175781250",
+    "witness_policy_ratio_upper": "363963073918806743/500000000000000000"
+  }
+}

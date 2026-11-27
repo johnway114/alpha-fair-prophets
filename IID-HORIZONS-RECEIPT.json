@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T16:30:07.114095+00:00",
+  "script": "check_iid_horizons.py",
+  "script_sha256": "82ae14efb3e931b2cff7d58de20a8b56584d48c774df65039024b66f59d1c1ea",
+  "input_sha256": {
+    "IID-FUTURE-MEAN.md": "3c911ff0a8e2364136ddfeaefa7be2eb99092f39ee388a16131adcff94b56404",
+    "IID-HORIZONS.md": "37d4e133084624b38dac6123837ac0e0a6ef4aaf915847a438886ced25b36a65"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "PROVED_UNIVERSAL",
+  "domain": "Exact scalar comparisons for the 0.64255 future-mean policy and the stationary 5/8 policy. The IID moment reductions and all-horizon induction are written proofs.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 0.0317,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": null,
+  "git_dirty": null,
+  "git_status": [],
+  "stdout": "{\"claim_status\": \"PROVED_UNIVERSAL\", \"domain\": \"Exact scalar comparisons for the 0.64255 future-mean policy and the stationary 5/8 policy. The IID moment reductions and all-horizon induction are written proofs.\", \"future_mean_ratio_strictly_above\": \"12851/20000\", \"bernstein_coefficients\": 484, \"minimum_margin\": \"7600772147/34320742753500\"}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "PROVED_UNIVERSAL",
+    "domain": "Exact scalar comparisons for the 0.64255 future-mean policy and the stationary 5/8 policy. The IID moment reductions and all-horizon induction are written proofs.",
+    "future_mean_ratio_strictly_above": "12851/20000",
+    "bernstein_coefficients": 484,
+    "minimum_margin": "7600772147/34320742753500"
+  }
+}

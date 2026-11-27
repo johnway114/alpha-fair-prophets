@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "timestamp_utc": "2026-11-27T15:54:10.986269+00:00",
+  "script": "check_three.py",
+  "script_sha256": "fc10cbcbeb6552f18c4fd539bd4bece5f0fba20341006ebc0a08e3f90a3228fd",
+  "input_sha256": {
+    "THREE-DRAWS.md": "326aa26c72b6059fb17dbaaff7b2f286e746c89535f217e9012ef189442ad1a0"
+  },
+  "args": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "claim_status": "COUNTEREXAMPLE_FOUND",
+  "domain": "Three independent draws from the specified three-atom law, ex-post alpha=1/2. Matrix caps bound all first and second shares; not the optimal three-date constant.",
+  "quantifiers": null,
+  "claim_validation_errors": [],
+  "passed": true,
+  "runtime_seconds": 0.0201,
+  "python_version": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "git_commit": null,
+  "git_dirty": null,
+  "git_status": [],
+  "stdout": "{\"claim_status\": \"COUNTEREXAMPLE_FOUND\", \"domain\": \"Three independent draws from the specified three-atom law, ex-post alpha=1/2. Matrix caps bound all first and second shares; not the optimal three-date constant.\", \"ratio_upper\": \"617132/735075\", \"prophet\": \"3\"}",
+  "stderr": "",
+  "parsed_output": {
+    "claim_status": "COUNTEREXAMPLE_FOUND",
+    "domain": "Three independent draws from the specified three-atom law, ex-post alpha=1/2. Matrix caps bound all first and second shares; not the optimal three-date constant.",
+    "ratio_upper": "617132/735075",
+    "prophet": "3"
+  }
+}
